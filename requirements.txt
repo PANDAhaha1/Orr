@@ -7,3 +7,4 @@ python-dotenv
 pymupdf
 easyocr
 numpy
+deep-translator
