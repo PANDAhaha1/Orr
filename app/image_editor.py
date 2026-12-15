@@ -4,7 +4,7 @@ from pathlib import Path
 import io
 
 
-FONT_PATH = "assets/NotoSansKhmer-Regular.ttf"
+FONT_PATH = "assets/NotoSansKhmer-VariableFont_wdth,wght.ttf"
 
 
 def render_manga(image_bytes: bytes, translations: list):
